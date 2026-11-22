@@ -1,9 +1,8 @@
-sentence-transformers
-chromadb
-langgraph
-langchain-openai
-python-dotenv
-langchain-core
-langchain-text-splitters
 pypdf
 python-docx
+python-dotenv
+langchain-text-splitters
+langchain-openai
+langgraph
+sentence-transformers
+chromadb

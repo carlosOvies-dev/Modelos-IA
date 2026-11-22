@@ -21,6 +21,8 @@ def leer_variable(nombre: str) -> str:
 carpeta_chroma = carpeta_actual / "chroma_rag"
 nombre_coleccion = "animales_marinos"
 nombre_modelo_embeddings = leer_variable("MODELO_EMBEDDINGS")
+tamano_chunk_env = int(leer_variable("TAMANO_CHUNK"))
+solapamiento_env = int(leer_variable("SOLAPAMIENTO"))
 
 
 def limpiar_metadatos(chunk) -> dict:
@@ -35,7 +37,9 @@ def limpiar_metadatos(chunk) -> dict:
     return datos
 
 
-def indexar_documentos(tamano_chunk: int = 350, solapamiento: int = 60):
+def indexar_documentos(tamano_chunk: int, solapamiento: int):
+    print(f"Configuracion de chunking -> Tamano: {tamano_chunk} | Solapamiento: {solapamiento}")
+
     # sacamos los trozos de texto usando nuestro script de chunking
     chunks = trocear_documentos(tamano_chunk=tamano_chunk, solapamiento=solapamiento)
     if not chunks:
@@ -81,24 +85,10 @@ def indexar_documentos(tamano_chunk: int = 350, solapamiento: int = 60):
         )
 
     print(f"Listo: {coleccion.count()} chunks guardados en {carpeta_chroma}")
-    return modelo_embeddings, coleccion
 
 
 if __name__ == "__main__":
-    modelo_prueba, coleccion_prueba = indexar_documentos(tamano_chunk=350, solapamiento=60)
-
-    # hacemos una busqueda rapida para ver si encuentra bien cosas sin usar el llm todavia
-    pregunta_prueba = "Que temperatura necesita la artemia para eclosionar?"
-    vector_pregunta = modelo_prueba.encode([pregunta_prueba], normalize_embeddings=True).tolist()
-    resultado = coleccion_prueba.query(
-        query_embeddings=vector_pregunta,
-        n_results=3,
-        include=["documents", "metadatas", "distances"],
+    indexar_documentos(
+        tamano_chunk=tamano_chunk_env,
+        solapamiento=solapamiento_env,
     )
-
-    print(f"\nPrueba de busqueda: {pregunta_prueba}")
-    for doc_id, texto, distancia in zip(
-        resultado["ids"][0], resultado["documents"][0], resultado["distances"][0]
-    ):
-        similitud = round(1 - distancia, 2)
-        print(f"  Similitud: {similitud} | [{doc_id}] -> {texto[:90].replace(chr(10), ' ')}...")
