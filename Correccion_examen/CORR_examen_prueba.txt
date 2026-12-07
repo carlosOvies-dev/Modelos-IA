@@ -1,0 +1,55 @@
+# Corrección del examen: examen_prueba.txt
+
+============================================================
+PREGUNTA: 1.-  ¿Qué es el Recall en aprendizaje automático?
+
+RESPUESTA DEL ALUMNO:
+El Recall es una métrica de clasificación.
+
+CORRECCIÓN:
+Ahora que la skill 'rubrica-fp' está cargada, procederemos a evaluar la respuesta del alumno utilizando la rúbrica proporcionada. Vamos a analizar la respuesta y asignar puntos según los criterios establecidos.
+
+### Criterio 1: Corrección técnica
+- **Puntos:** 3
+- **Justificación:** La respuesta del alumno es correcta en el sentido de que ha identificado que el Recall es una métrica de clasificación, pero no ha proporcionado una definición más detallada o contextualizada. Esto es correcto, pero podría haber sido más completo.
+
+### Criterio 2: Precisión del vocabulario
+- **Puntos:** 2
+- **Justificación:** El alumno ha usado el término técnico "métrica de clasificación" correctamente, pero no ha proporcionado un ejemplo o una explicación más detallada de cómo se utiliza el Recall en el aprendizaje automático.
+
+### Criterio 3: Ejemplo o aplicación
+- **Puntos:** 0
+- **Justificación:** La respuesta no incluye ningún ejemplo o aplicación del Recall en el aprendizaje automático, lo que resulta en una puntuación de 0 en este criterio.
+
+### Criterio 4: Claridad
+- **Puntos:** 1
+- **Justificación:** La respuesta es clara en el sentido de que se entiende a la primera, pero podría haber sido más detallada y completa.
+
+### Nota final
+- **Nota:** 6/10
+
+### Feedback
+- **Alumno ha hecho bien:** Ha identificado correctamente que el Recall es una métrica de clasificación.
+- **Alumno debe mejorar:** Debe proporcionar una definición más detallada del Recall, incluir un ejemplo o aplicación de su uso en el aprendizaje automático, y mejorar la precisión del vocabulario para incluir más detalles técnicos.
+
+Espero que esta evaluación sea útil para el alumno. Si necesitas más ayuda, no dudes en preguntar.
+
+============================================================
+PREGUNTA: 2.-  ¿Qué es el sobreajuste (overfitting)?
+
+RESPUESTA DEL ALUMNO:
+Es cuando el modelo se aprende de memoria los datos de entrenamiento y luego falla al predecir datos nuevos porque no sabe generalizar. Por ejemplo, un alumno que memoriza un examen resuelto pero suspende si le cambian los números.
+
+CORRECCIÓN:
+Lo siento por el error. Vamos a utilizar la rúbrica que se proporcionó en la skill 'rubrica-fp'. A continuación, evaluaremos la respuesta del alumno según los criterios de la rúbrica.
+
+| Criterio | Puntos | Justificación |
+|---|---|---|
+| Corrección técnica | 4 | La definición es correcta y no contiene errores conceptuales. El alumno ha explicado correctamente el concepto de sobreajuste (overfitting). |
+| Precisión del vocabulario | 2 | Usa los términos técnicos adecuados (p. ej. entrenamiento, validación, generalización). El alumno ha utilizado correctamente estos términos en su respuesta. |
+| Ejemplo o aplicación | 1 | Incluye un ejemplo propio que demuestra comprensión. El ejemplo es relevante y ayuda a entender el concepto. |
+| Claridad | 1 | Se entiende a la primera, sin ambigüedades. La respuesta es clara y directa. |
+
+**Nota final:** 8/10
+
+**Feedback:** Has proporcionado una definición correcta del sobreajuste y has incluido un ejemplo relevante. Sin embargo, podrías mejorar la precisión del vocabulario al utilizar términos técnicos específicos del contexto, como 'generalización'. ¡Muy bien por la claridad y la comprensión del concepto!

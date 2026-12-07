@@ -1,0 +1,7 @@
+1.-  ¿Qué es el Recall en aprendizaje automático?
+
+El Recall es una métrica de clasificación.
+
+2.-  ¿Qué es el sobreajuste (overfitting)?
+
+Es cuando el modelo se aprende de memoria los datos de entrenamiento y luego falla al predecir datos nuevos porque no sabe generalizar. Por ejemplo, un alumno que memoriza un examen resuelto pero suspende si le cambian los números.
