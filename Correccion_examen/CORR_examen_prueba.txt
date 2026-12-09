@@ -7,32 +7,18 @@ RESPUESTA DEL ALUMNO:
 El Recall es una métrica de clasificación.
 
 CORRECCIÓN:
-Ahora que la skill 'rubrica-fp' está cargada, procederemos a evaluar la respuesta del alumno utilizando la rúbrica proporcionada. Vamos a analizar la respuesta y asignar puntos según los criterios establecidos.
+| Criterio | Puntos | Justificación |
+|---|---|---|
+| Corrección técnica | 2 / 5 | La definición es correcta (es una métrica de clasificación), pero al ser una respuesta de una sola frase vaga, se aplica la penalización máxima de 2 puntos en este criterio. |
+| Precisión del vocabulario | 1 / 2 | Menciona correctamente que es una "métrica de clasificación", pero no profundiza en términos clave asociados como falsos negativos o verdaderos positivos. |
+| Ejemplo o aplicación | 0 / 2 | No incluye ningún ejemplo ni aplicación práctica que demuestre comprensión. |
+| Claridad | 1 / 1 | La frase es clara y directa, aunque extremadamente escueta. |
 
-### Criterio 1: Corrección técnica
-- **Puntos:** 3
-- **Justificación:** La respuesta del alumno es correcta en el sentido de que ha identificado que el Recall es una métrica de clasificación, pero no ha proporcionado una definición más detallada o contextualizada. Esto es correcto, pero podría haber sido más completo.
+**Nota final:** **4,0 / 10**
 
-### Criterio 2: Precisión del vocabulario
-- **Puntos:** 2
-- **Justificación:** El alumno ha usado el término técnico "métrica de clasificación" correctamente, pero no ha proporcionado un ejemplo o una explicación más detallada de cómo se utiliza el Recall en el aprendizaje automático.
-
-### Criterio 3: Ejemplo o aplicación
-- **Puntos:** 0
-- **Justificación:** La respuesta no incluye ningún ejemplo o aplicación del Recall en el aprendizaje automático, lo que resulta en una puntuación de 0 en este criterio.
-
-### Criterio 4: Claridad
-- **Puntos:** 1
-- **Justificación:** La respuesta es clara en el sentido de que se entiende a la primera, pero podría haber sido más detallada y completa.
-
-### Nota final
-- **Nota:** 6/10
-
-### Feedback
-- **Alumno ha hecho bien:** Ha identificado correctamente que el Recall es una métrica de clasificación.
-- **Alumno debe mejorar:** Debe proporcionar una definición más detallada del Recall, incluir un ejemplo o aplicación de su uso en el aprendizaje automático, y mejorar la precisión del vocabulario para incluir más detalles técnicos.
-
-Espero que esta evaluación sea útil para el alumno. Si necesitas más ayuda, no dudes en preguntar.
+### Feedback para el alumno
+* **Lo que has hecho bien:** Has identificado correctamente que el Recall es una métrica utilizada en clasificación.
+* **Lo que debes mejorar:** Debes desarrollar más tus respuestas técnicas explicando qué mide exactamente (la proporción de positivos reales que se han predicho correctamente) y aportando ejemplos o fórmulas que demuestren un dominio completo del concepto.
 
 ============================================================
 PREGUNTA: 2.-  ¿Qué es el sobreajuste (overfitting)?
@@ -41,15 +27,15 @@ RESPUESTA DEL ALUMNO:
 Es cuando el modelo se aprende de memoria los datos de entrenamiento y luego falla al predecir datos nuevos porque no sabe generalizar. Por ejemplo, un alumno que memoriza un examen resuelto pero suspende si le cambian los números.
 
 CORRECCIÓN:
-Lo siento por el error. Vamos a utilizar la rúbrica que se proporcionó en la skill 'rubrica-fp'. A continuación, evaluaremos la respuesta del alumno según los criterios de la rúbrica.
-
 | Criterio | Puntos | Justificación |
 |---|---|---|
-| Corrección técnica | 4 | La definición es correcta y no contiene errores conceptuales. El alumno ha explicado correctamente el concepto de sobreajuste (overfitting). |
-| Precisión del vocabulario | 2 | Usa los términos técnicos adecuados (p. ej. entrenamiento, validación, generalización). El alumno ha utilizado correctamente estos términos en su respuesta. |
-| Ejemplo o aplicación | 1 | Incluye un ejemplo propio que demuestra comprensión. El ejemplo es relevante y ayuda a entender el concepto. |
-| Claridad | 1 | Se entiende a la primera, sin ambigüedades. La respuesta es clara y directa. |
+| Corrección técnica | 5 | La definición es conceptualmente perfecta y explica con precisión el problema del sobreajuste. |
+| Precisión del vocabulario | 2 | Utiliza correctamente términos técnicos clave como "modelo", "datos de entrenamiento", "predecir" y "generalizar". |
+| Ejemplo o aplicación | 2 | Incluye un ejemplo analógico muy claro y acertado que demuestra una comprensión profunda del concepto. |
+| Claridad | 1 | La redacción es directa, estructurada y se entiende a la primera sin ambigüedades. |
 
-**Nota final:** 8/10
+**Nota final: 10 / 10**
 
-**Feedback:** Has proporcionado una definición correcta del sobreajuste y has incluido un ejemplo relevante. Sin embargo, podrías mejorar la precisión del vocabulario al utilizar términos técnicos específicos del contexto, como 'generalización'. ¡Muy bien por la claridad y la comprensión del concepto!
+**Feedback para el alumno:**
+* **Lo que has hecho bien:** Has explicado el concepto de manera impecable y el ejemplo del examen es excelente para demostrar que has entendido perfectamente la diferencia entre memorizar y generalizar.
+* **Qué debes mejorar:** ¡Sigue así! Tu respuesta es completa, precisa y no requiere ninguna mejora.

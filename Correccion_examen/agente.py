@@ -14,17 +14,18 @@ from herramientas import CATALOGO, HERRAMIENTAS
 load_dotenv()
 
 clave_google = os.getenv("GOOGLE_API_KEY")
-url_proxy = os.getenv("GEMINI_BASE_URL")
+url_proxy = os.getenv("GOOGLE_GEMINI_BASE_URL")
 modelo_ollama = os.getenv("MODELO_OLLAMA", "qwen2.5:7b-instruct")
 
-# Si hay API Key de Google la uso; si está vacía, tiro de Ollama en local
+# Si hay API Key de Google uso el proxy de clase; si no, tiro de Ollama en local
 if clave_google:
     print("Usando Gemini (API de Google / Proxy)")
     modelo_llm = ChatGoogleGenerativeAI(
-        model="gemini-3.6-flash",
+        model="gemini-3.5-flash-lite",
         google_api_key=clave_google,
         base_url=url_proxy,
         temperature=0,
+        max_output_tokens=1024,
     )
 else:
     print(f"Sin API Key de Google. Usando Ollama local con: {modelo_ollama}")
