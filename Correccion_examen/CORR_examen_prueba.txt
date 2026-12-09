@@ -9,16 +9,16 @@ El Recall es una métrica de clasificación.
 CORRECCIÓN:
 | Criterio | Puntos | Justificación |
 |---|---|---|
-| Corrección técnica | 2 / 5 | La definición es correcta (es una métrica de clasificación), pero al ser una respuesta de una sola frase vaga, se aplica la penalización máxima de 2 puntos en este criterio. |
-| Precisión del vocabulario | 1 / 2 | Menciona correctamente que es una "métrica de clasificación", pero no profundiza en términos clave asociados como falsos negativos o verdaderos positivos. |
-| Ejemplo o aplicación | 0 / 2 | No incluye ningún ejemplo ni aplicación práctica que demuestre comprensión. |
+| Corrección técnica | 2 / 5 | La definición es correcta (es una métrica de clasificación), pero al ser una respuesta de una sola frase vaga, se aplica la penalización máxima establecida en la rúbrica. |
+| Precisión del vocabulario | 0.5 / 2 | Menciona "métrica de clasificación", pero falta profundizar en el concepto técnico (como la proporción de verdaderos positivos). |
+| Ejemplo o aplicación | 0 / 2 | No incluye ningún ejemplo ni aplicación práctica. |
 | Claridad | 1 / 1 | La frase es clara y directa, aunque extremadamente escueta. |
 
-**Nota final:** **4,0 / 10**
+**Nota final:** **3.5 / 10**
 
 ### Feedback para el alumno
 * **Lo que has hecho bien:** Has identificado correctamente que el Recall es una métrica utilizada en clasificación.
-* **Lo que debes mejorar:** Debes desarrollar más tus respuestas técnicas explicando qué mide exactamente (la proporción de positivos reales que se han predicho correctamente) y aportando ejemplos o fórmulas que demuestren un dominio completo del concepto.
+* **Lo que debes mejorar:** Debes desarrollar más la respuesta explicando qué mide exactamente (la capacidad del modelo para identificar todos los casos positivos reales) y añadir un ejemplo práctico que demuestre tu comprensión.
 
 ============================================================
 PREGUNTA: 2.-  ¿Qué es el sobreajuste (overfitting)?
@@ -29,13 +29,12 @@ Es cuando el modelo se aprende de memoria los datos de entrenamiento y luego fal
 CORRECCIÓN:
 | Criterio | Puntos | Justificación |
 |---|---|---|
-| Corrección técnica | 5 | La definición es conceptualmente perfecta y explica con precisión el problema del sobreajuste. |
-| Precisión del vocabulario | 2 | Utiliza correctamente términos técnicos clave como "modelo", "datos de entrenamiento", "predecir" y "generalizar". |
-| Ejemplo o aplicación | 2 | Incluye un ejemplo analógico muy claro y acertado que demuestra una comprensión profunda del concepto. |
-| Claridad | 1 | La redacción es directa, estructurada y se entiende a la primera sin ambigüedades. |
+| Corrección técnica | 5 | La definición es conceptualmente perfecta; explica con precisión el exceso de memorización y la falta de generalización. |
+| Precisión del vocabulario | 2 | Utiliza correctamente términos técnicos clave como modelo, datos de entrenamiento y generalizar. |
+| Ejemplo o aplicación | 2 | Incluye un ejemplo analógico muy claro y acertado (el alumno que memoriza y suspende si cambian los números). |
+| Claridad | 1 | La redacción es directa, fluida y se entiende perfectamente a la primera. |
 
 **Nota final: 10 / 10**
 
-**Feedback para el alumno:**
-* **Lo que has hecho bien:** Has explicado el concepto de manera impecable y el ejemplo del examen es excelente para demostrar que has entendido perfectamente la diferencia entre memorizar y generalizar.
-* **Qué debes mejorar:** ¡Sigue así! Tu respuesta es completa, precisa y no requiere ninguna mejora.
+* **Lo que has hecho bien:** Has explicado el concepto con total precisión técnica y has incluido un ejemplo excelente que demuestra que has comprendido perfectamente la diferencia entre memorizar y aprender.
+* **Lo que debes mejorar:** Sigue manteniendo este nivel de claridad y rigor técnico en tus respuestas; no hay aspectos negativos que destacar en esta ocasión.
