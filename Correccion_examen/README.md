@@ -9,7 +9,7 @@ El flujo que sigue es:
 2. Envía cada respuesta de una en una al agente para que cargue la skill `rubrica-fp`, consulte los criterios en `rubrica.md`, puntúe la respuesta sobre 10 y redacte feedback.
 3. Guarda todas las correcciones en un archivo nuevo en la misma carpeta con el prefijo `CORR_` (por ejemplo, `CORR_examen_prueba.txt`).
 
-Si configuras una clave de Google en el `.env`, usa **Gemini** (directo o con proxy). Si la dejas vacía, tira automáticamente de **Ollama en local** (`qwen2.5:7b-instruct`).
+Si configuras una clave de Google en el `.env`, usa **Gemini** (`gemini-3.5-flash-lite`, directo o con proxy). Si la dejas vacía, tira automáticamente de **Ollama en local** (`qwen2.5:7b-instruct`).
 
 ## Guía de instalación paso a paso
 
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-- **Para usar Gemini:** rellena `GOOGLE_API_KEY` (y `GEMINI_BASE_URL` si usas proxy).
+- **Para usar Gemini:** rellena `GOOGLE_API_KEY` (y `GOOGLE_GEMINI_BASE_URL` si usas proxy).
 - **Para usar Ollama en local:** deja `GOOGLE_API_KEY` vacía, asegúrate de tener Ollama abierto y el modelo descargado (`ollama pull qwen2.5:7b-instruct`).
 
 4. Ejecuta el programa pasando tu archivo de examen (o sin argumentos para usar el de prueba):
